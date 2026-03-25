@@ -1,0 +1,137 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+
+# Environment Variables
+
+# =========================
+
+.env
+.env.*
+*.env
+
+# =========================
+
+# Logs
+
+# =========================
+
+*.log
+logs/
+log/
+
+# =========================
+
+# Database
+
+# =========================
+
+*.db
+*.sqlite3
+*.sqlite
+postgres_data/
+
+# =========================
+
+# Build / Distribution
+
+# =========================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+
+# Cache
+
+# =========================
+
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+
+# IDE / Editor
+
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+
+# OS Files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Coverage / Testing
+
+# =========================
+
+htmlcov/
+.coverage
+coverage.xml
+
+# =========================
+
+# Docker
+
+# =========================
+
+docker-compose.override.yml
+
+# =========================
+
+# Uvicorn / FastAPI
+
+# =========================
+
+*.pid
+*.sock
+
+# =========================
+
+# Secrets / Keys
+
+# =========================
+
+*.pem
+*.key
+*.crt
+
+# =========================
+
+# Node (if frontend exists)
+
+# =========================
+
+node_modules/
+.next/
+npm-debug.log*
+yarn-error.log*

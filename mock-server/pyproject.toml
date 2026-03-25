@@ -1,0 +1,9 @@
+[project]
+name = "mock-server"
+version = "1.0.0"
+description = "Flask mock server for customer data"
+requires-python = ">=3.10"
+dependencies = [
+    "Flask==2.3.3",
+    "Werkzeug==2.3.7",
+]

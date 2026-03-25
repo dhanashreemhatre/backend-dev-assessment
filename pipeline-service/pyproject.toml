@@ -1,0 +1,13 @@
+[project]
+name = "pipeline-service"
+version = "1.0.0"
+description = "FastAPI data ingestion pipeline"
+requires-python = ">=3.10"
+dependencies = [
+    "FastAPI==0.104.1",
+    "uvicorn==0.24.0",
+    "SQLAlchemy==2.0.23",
+    "psycopg2-binary==2.9.9",
+    "requests==2.31.0",
+    "pydantic==2.5.0",
+]
